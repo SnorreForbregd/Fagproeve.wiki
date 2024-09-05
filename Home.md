@@ -1,6 +1,7 @@
 # Welcome to the wiki for the app "Virtual Language"!
 
-### Important notice: This is not an app that will be published, this is simply part of my apprentice exam
+### Important notice
+This is not an app that will be published, this is simply part of my apprentice exam
 
 This wiki is created for people to understand the usage of this app, and how to contribute to it.
 
