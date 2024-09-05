@@ -1,1 +1,1 @@
-A collection of articles useful for developers
+A collection of articles for developers
